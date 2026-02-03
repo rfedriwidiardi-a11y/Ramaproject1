@@ -156,7 +156,7 @@ function updateData() {
     cells[4].innerText = persen+"%";
 
     if(persen<=50){
-      notif.push(`⚠️ ${karyawan.nama||"Karyawan "+(index+1)} (${karyawan.email}) di bawah 50%`);
+      notif.push(`${karyawan.nama||"Karyawan "+(index+1)} (${karyawan.email}) di bawah 50%`);
       emailjs.send('service_jfp4hw8','template_pgfl63e',{
         nama:karyawan.nama,
         persen:persen,
